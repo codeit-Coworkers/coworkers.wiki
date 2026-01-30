@@ -33,47 +33,32 @@
 CalendarDate와 CalendarTime이 결합된 통합 예약 컴포넌트입니다. 날짜 변경 시 선택된 시간이 초기화되는 로직이 포함되어 있습니다.
 
 ## 🎨 사용 예시
-
-### 기본 사용법
+### 날짜 단독 사용법
 ```
-import CalendarDate from "@/components/common/Calendar/CalendarDate";
-import CalendarTime from "@/components/common/Calendar/CalendarTime";
-import Calendar from "@/components/common/Calendar/Calendar";
+import CalendarDate from "@/components/common/CalendarDate";
 
-// 또는 상대 경로: 
-import CalendarDate from "../components/common/Calendar/CalendarDate";
-import CalendarTime from "../components/common/Calendar/CalendarTime";
-import Calendar from "../components/common/Calendar/Calendar";
+<CalendarDate 
+  selectedDate={date} 
+  onSelectDate={(newDate) => setDate(newDate)} 
+/>
 ```
-### 통합 사용 (Combined Usage)
+### 시간 단독 사용법
+```
+import CalendarTime from "@/components/common/CalendarTime";
+
+// 1. 기본 사용 (시간 선택)
+<CalendarTime 
+  selectedTime={time} 
+  onSelectTime={(newTime) => setTime(newTime)} 
+/>
+
+// 2. 초기값 예시
+// selectedTime="14:30" 전달 시 해당 항목 하이라이트
+```
+### 통합 사용법
 ```
 import Calendar from "@/components/common/Calendar";
 
-function ReservationPage() {
-  return (
-    <div className="flex flex-col items-center">
-      <h2>방문 일정 선택</h2>
-      {/* 날짜와 시간이 통합된 카드 형태의 컴포넌트 */}
-      <Calendar />
-    </div>
-  );
-}
-```
-
-### 단독 사용법
-```
-import CalendarDate from "@/components/common/CalendarDate";
-import CalendarTime from "@/components/common/CalendarTime";
-
-function CustomPicker() {
-  const [date, setDate] = useState<Date | null>(null);
-  const [time, setTime] = useState<string | null>(null);
-
-  return (
-    <div className="flex gap-10">
-      <CalendarDate selectedDate={date} onSelectDate={setDate} />
-      <CalendarTime selectedTime={time} onSelectTime={setTime} />
-    </div>
-  );
-}
+// 기본 통합형 사용 (날짜 + 시간 선택)
+<Calendar />
 ```
