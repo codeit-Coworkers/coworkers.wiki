@@ -1,6 +1,9 @@
 ## Todo Component
 할 일 목록을 표시하고 완료 상태를 변경할 수 있는 공통 컴포넌트입니다. 하나의 컴포넌트로 모바일과 웹 환경에 모두 대응할 수 있도록 설계되었습니다.
 
+<img width="903" height="841" alt="image" src="https://github.com/user-attachments/assets/9be3d54a-7ba6-488c-8f13-05e8d79ceced" />
+
+
 ## 📦 Props
 
 Prop | Type | Required | Description
