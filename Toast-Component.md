@@ -3,10 +3,11 @@
 
 ## 📦 Props
 Prop | Type | Required | Description
- -- | -- | -- | -- message | string | ✅ | 토스트에 표시될 알림 문구 
-onSave | () => void | ✅ | '변경사항 저장하기' 버튼 클릭 시 실행될 핸들러 함수 
-onClose | () => void | ✅ | 토스트가 닫힐 때 부모 상태를 동기화하기 위한 콜백 함수 
-duration | number | ❌ | 토스트 유지 시간 (ms 단위, 기본값: 5000)
+-- | -- | -- | --
+message | string | ✅ | 토스트에 표시될 알림 문구
+onSave | () => void | ✅ | '변경사항 저장하기' 버튼 클릭 시 실행될 핸들러 함수
+onClose | () => void | ✅ | 토스트가 닫힐 때(자동 소멸 포함) 부모 상태를 제어하기 위한 콜백 함수
+duration | number | ❌ | 토스트가 화면에 유지되는 시간 (ms 단위, 기본값: 5000)
 
 ## 🎨 주요 특징
 반응형 레이아웃 (Responsive)
