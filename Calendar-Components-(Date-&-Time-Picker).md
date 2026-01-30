@@ -20,6 +20,8 @@ onSelectDate | (date: Date) => void | ✅ | 날짜 클릭 시 호출되는 핸�
 
 ## 2. CalendarTime (시간 선택)
 오전/오후 세그먼트와 시간 리스트로 구성된 시간 선택 컴포넌트입니다.
+<img width="1030" height="592" alt="image" src="https://github.com/user-attachments/assets/85221818-e84c-47a6-aabb-bb90b36212ba" />
+
 
 ### 📦 Props
 Prop | Type | Required | Description
