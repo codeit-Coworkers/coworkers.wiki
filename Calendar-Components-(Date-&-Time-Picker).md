@@ -47,7 +47,6 @@ import Calendar from "../components/common/Calendar/Calendar";
 ```
 ### 통합 사용 (Combined Usage)
 ```
-Calendar 컴포넌트를 사용하여 날짜와 시간이 통합된 카드 형태로 간편하게 사용할 수 있습니다.
 
 TypeScript
 import Calendar from "@/components/common/Calendar";
