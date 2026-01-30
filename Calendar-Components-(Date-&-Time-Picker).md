@@ -47,8 +47,6 @@ import Calendar from "../components/common/Calendar/Calendar";
 ```
 ### 통합 사용 (Combined Usage)
 ```
-
-TypeScript
 import Calendar from "@/components/common/Calendar";
 
 function ReservationPage() {
