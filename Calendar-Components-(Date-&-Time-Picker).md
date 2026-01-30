@@ -4,6 +4,7 @@
 
 ## 1. CalendarDate (날짜 선택)
 날짜를 선택하는 달력 컴포넌트입니다. 연도/월 선택 모드를 지원합니다.
+<img width="1059" height="794" alt="image" src="https://github.com/user-attachments/assets/bdc69f5d-0988-447c-8ca1-bb0e7053b4b5" />
 
 ### 📦 Props
 
