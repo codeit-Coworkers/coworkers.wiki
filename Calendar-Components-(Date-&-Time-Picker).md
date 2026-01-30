@@ -37,7 +37,7 @@ onSelectTime | (time: string) => void | ✅ | 시간 클릭 시 호출되는 핸
 ## 3. Calendar (통합형)
 CalendarDate와 CalendarTime이 결합된 통합 예약 컴포넌트입니다. 날짜 변경 시 선택된 시간이 초기화되는 로직이 포함되어 있습니다.
 
-## 🎨 사용 예시
+## 💻 사용 예시
 ### 날짜 단독 사용법
 ```
 import CalendarDate from "@/components/common/CalendarDate";
