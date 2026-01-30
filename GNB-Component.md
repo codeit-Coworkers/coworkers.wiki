@@ -24,7 +24,7 @@
 ### 전역 상태 (useGnbStore)
 - **`isFolded`**: 사이드바 접힘 상태
 - **`toggleFolded`**: 접힘 토글 함수
-- **`selectedItem`**: 현재 선택된 메뉴 아이템
+- **`selectedItem`**: 현재 선택된 메뉴 아이템(추후 삭제 / UI를 위한 임시 사용)
 
 ## 🎨 사용 예시
 
