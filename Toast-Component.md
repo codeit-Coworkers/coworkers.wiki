@@ -1,6 +1,8 @@
 ## Toast Component
 사용자의 변경사항을 감지하여 알림을 주고, 즉각적인 저장 액션을 유도하는 공통 컴포넌트입니다. 하나의 컴포넌트로 모바일과 웹/태블릿 환경의 레이아웃 차이를 자동으로 대응하도록 설계되었습니다.
 
+<img width="1235" height="326" alt="image" src="https://github.com/user-attachments/assets/a0249ca1-c719-4b8e-8c13-3b8e287af45e" />
+
 ## 📦 Props
 Prop | Type | Required | Description
 -- | -- | -- | --
