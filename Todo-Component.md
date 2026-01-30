@@ -18,7 +18,12 @@ isWeb | boolean | ❌ | 웹 버전 UI 적용 여부 (기본값: false)
 - 디자인 시스템 반영 (Style)
 
 ## 💻 사용 예시
+```
+import CalendarDate from "@/components/common/Todo/todo";
 
+// 또는 상대 경로: 
+import CalendarDate from "../components/common/Todo/todo";
+```
 ```
 // 1. 모바일 버전 (기본)
 <Todo 
