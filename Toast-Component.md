@@ -1,14 +1,14 @@
 ## Toast Component
 사용자의 변경사항을 감지하여 알림을 주고, 즉각적인 저장 액션을 유도하는 공통 컴포넌트입니다. 하나의 컴포넌트로 모바일과 웹/태블릿 환경의 레이아웃 차이를 자동으로 대응하도록 설계되었습니다.
 
-##📦 Props
+## 📦 Props
 Prop | Type | Required | Description
  -- | -- | -- | -- message | string | ✅ | 토스트에 표시될 알림 문구 
 onSave | () => void | ✅ | '변경사항 저장하기' 버튼 클릭 시 실행될 핸들러 함수 
 onClose | () => void | ✅ | 토스트가 닫힐 때 부모 상태를 동기화하기 위한 콜백 함수 
 duration | number | ❌ | 토스트 유지 시간 (ms 단위, 기본값: 5000)
 
-##🎨 주요 특징
+## 🎨 주요 특징
 반응형 레이아웃 (Responsive)
 - 화면 너비에 따라 가변형(Desktop) 및 고정형(Mobile) 사이즈로 자동 대응합니다.
 - 모바일: w-[calc(100vw-32px)], 아이콘 숨김 처리, text-sm-sb 적용.
