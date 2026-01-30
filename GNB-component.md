@@ -1,6 +1,14 @@
-# GNB 컴포넌트
+# GNB component
 
 글로벌 네비게이션 바 컴포넌트입니다. 화면 크기에 따라 모바일/데스크탑 버전을 자동으로 렌더링합니다.
+
+
+## 스크린 샷
+<img width="1011" height="741" alt="image" src="https://github.com/user-attachments/assets/b06ba40c-fd33-4ce7-a47a-61805d05ff73" />
+
+
+## TestPage 경로
+- /test/gnb
 
 ## 📦 Props
 
