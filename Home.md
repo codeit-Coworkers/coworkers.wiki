@@ -9,7 +9,7 @@
 - [작업 진행 가이드](https://github.com/codeit-Coworkers/coworkers/wiki/%EC%9E%91%EC%97%85-%EC%A7%84%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [Git 브랜치 전략](https://github.com/codeit-Coworkers/coworkers/wiki/%EA%B8%B0%ED%83%80-%EC%A0%84%EB%9E%B5-%EA%B2%B0%EC%A0%95-%EB%A1%9C%EA%B7%B8:-Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - [PR 및 코드 리뷰 규칙](https://github.com/codeit-Coworkers/coworkers/wiki/PR-%EB%A6%AC%EB%B7%B0-%EA%B8%B0%EC%A4%80-(TODO))
-- 커밋 메시지 컨벤션
+- 기타 협업 규
 
 ### 🎨 UI / UX
 - 반응형 전략 (Mobile First)
