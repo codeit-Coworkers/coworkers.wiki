@@ -1,2 +1,5 @@
 - [Home](https://github.com/codeit-Coworkers/coworkers/wiki)
-- [Cpomponents](https://github.com/codeit-Coworkers/coworkers/wiki/Components)
+- [폴더 구조]
+- [컴포넌트](https://github.com/codeit-Coworkers/coworkers/wiki/Components)
+- [협업 규칙]
+- [의사 결정 로그]
