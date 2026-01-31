@@ -1,5 +1,4 @@
-### 🏠 개요
-- Home
+
 - [R&R (역할과 책임)](https://github.com/codeit-Coworkers/coworkers/wiki/R&R-(%EC%97%AD%ED%95%A0%EA%B3%BC-%EC%B1%85%EC%9E%84))
 - [프로젝트 일정](https://github.com/codeit-Coworkers/coworkers/wiki/%F0%9F%93%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%BC%EC%A0%95)
 
