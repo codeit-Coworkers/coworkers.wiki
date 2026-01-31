@@ -10,4 +10,4 @@
 ### - input
 ### - modal
 ### - dropdown
-### - gnb
+### - [gnb](https://github.com/codeit-Coworkers/coworkers/wiki/GNB-Component)
