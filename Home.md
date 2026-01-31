@@ -8,9 +8,6 @@
 - 상태 관리 및 데이터 패칭
 - 렌더링 전략 (서버 / 클라이언트)
 
-### 📱 기술스택
-- PWA 도입 고려 사항
-
 ### 🤝 협업 규칙
 - [작업 진행 가이드](https://github.com/codeit-Coworkers/coworkers/wiki/%EC%9E%91%EC%97%85-%EC%A7%84%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - Git 브랜치 전략
