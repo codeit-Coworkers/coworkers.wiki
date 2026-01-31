@@ -11,15 +11,5 @@
 - [PR 및 코드 리뷰 규칙](https://github.com/codeit-Coworkers/coworkers/wiki/PR-%EB%A6%AC%EB%B7%B0-%EA%B8%B0%EC%A4%80-(TODO))
 - [기타 협업 규칙](https://github.com/codeit-Coworkers/coworkers/wiki/%EA%B8%B0%ED%83%80-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99)
 
-### 🎨 UI / UX
-- 반응형 전략 (Mobile First)
-- Tailwind 사용 기준
-- 접근성 가이드
-
-### 🧠 결정 기록
-- 아키텍처 결정 로그 (ADR)
-- 주요 논의 및 트레이드오프
-
-### 🚧 진행 중
-- 논의 예정 사항
-- 실험 및 검토 항목
+### 📝 기록
+- [회의록](https://github.com/codeit-Coworkers/coworkers/wiki/%F0%9F%93%9D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
