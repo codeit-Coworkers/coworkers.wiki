@@ -3,7 +3,7 @@
 - [프로젝트 일정](https://github.com/codeit-Coworkers/coworkers/wiki/%F0%9F%93%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%BC%EC%A0%95)
 
 ### 🧱 아키텍처
-- 폴더 구조
+- [폴더 구조](https://github.com/codeit-Coworkers/coworkers/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0-%EA%B2%B0%EC%A0%95-%EB%A1%9C%EA%B7%B8)
 
 ### 🤝 협업 규칙
 - [작업 진행 가이드](https://github.com/codeit-Coworkers/coworkers/wiki/%EC%9E%91%EC%97%85-%EC%A7%84%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C)
