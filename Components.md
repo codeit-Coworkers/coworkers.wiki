@@ -4,7 +4,7 @@
 ### - badge
 ### - chip
 ### - calendar
-### - todo
+### - [todo](https://github.com/codeit-Coworkers/coworkers/wiki/Todo-Component)
 ### - [toast](https://github.com/codeit-Coworkers/coworkers/wiki/Toast-Component)
 ### - button
 ### - input
