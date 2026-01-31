@@ -4,9 +4,6 @@
 
 ### 🧱 아키텍처
 - 폴더 구조
-- 컴포넌트 설계 전략
-- 상태 관리 및 데이터 패칭
-- 렌더링 전략 (서버 / 클라이언트)
 
 ### 🤝 협업 규칙
 - [작업 진행 가이드](https://github.com/codeit-Coworkers/coworkers/wiki/%EC%9E%91%EC%97%85-%EC%A7%84%ED%96%89-%EA%B0%80%EC%9D%B4%EB%93%9C)
