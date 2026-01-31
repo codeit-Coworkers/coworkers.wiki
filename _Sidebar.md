@@ -1,4 +1,5 @@
 - [Home](https://github.com/codeit-Coworkers/coworkers/wiki)
+- [기술 스택]
 - [폴더 구조]
 - [컴포넌트](https://github.com/codeit-Coworkers/coworkers/wiki/Components)
 - [협업 규칙]
