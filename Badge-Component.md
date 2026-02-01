@@ -27,7 +27,6 @@
 ### 기본 사용법
 ```
 import Badge from "@/components/common/Badge";
-// 또는 상대경로: import Badge from "../../../components/common/Badge";
 
 
 function MyComponent() {
