@@ -32,7 +32,6 @@
 
 ```
 import Chip from "@/components/common/Chip";
-// 또는 상대경로: import Chip from "../../../components/common/Chip";
 
 function MyComponent() {
   return (
