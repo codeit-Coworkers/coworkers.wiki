@@ -15,5 +15,5 @@
 - [회의록](https://github.com/codeit-Coworkers/coworkers/wiki/%F0%9F%93%9D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 
-### 기타
-- 
+### 기타(작업시 필요한 사항)
+- [Tasks API 명세 (frequencyType별 정리)](https://github.com/codeit-Coworkers/coworkers/wiki/Tasks-API-%EB%AA%85%EC%84%B8-(frequencyType%EB%B3%84-%EC%A0%95%EB%A6%AC))
