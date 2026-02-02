@@ -13,3 +13,7 @@
 
 ### 📝 기록
 - [회의록](https://github.com/codeit-Coworkers/coworkers/wiki/%F0%9F%93%9D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+
+### 기타
+- 
