@@ -17,3 +17,4 @@
 
 ### 기타(작업시 필요한 사항)
 - [Tasks API 명세 (frequencyType별 정리)](https://github.com/codeit-Coworkers/coworkers/wiki/Tasks-API-%EB%AA%85%EC%84%B8-(frequencyType%EB%B3%84-%EC%A0%95%EB%A6%AC))
+- [테스트계정](https://github.com/codeit-Coworkers/coworkers/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B3%84%EC%A0%95)
