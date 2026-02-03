@@ -19,3 +19,4 @@
 ### 기타(작업시 필요한 사항)
 - [Tasks API 명세 (frequencyType별 정리)](https://github.com/codeit-Coworkers/coworkers/wiki/Tasks-API-%EB%AA%85%EC%84%B8-(frequencyType%EB%B3%84-%EC%A0%95%EB%A6%AC))
 - [테스트계정](https://github.com/codeit-Coworkers/coworkers/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B3%84%EC%A0%95)
+- [에러 처리 시스템 가이드(ErrorBoundary Suspense 사용법)](https://github.com/codeit-Coworkers/coworkers/wiki/%EC%97%90%EB%9F%AC-%EC%B2%98%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%80%EC%9D%B4%EB%93%9C(ErrorBoundary---Suspense-%EC%82%AC%EC%9A%A9%EB%B2%95))
