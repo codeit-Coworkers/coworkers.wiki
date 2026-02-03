@@ -34,8 +34,19 @@ font-pretendard 서체 및 shadow-lg를 통한 카드 타입 UI 구현.
 
 
 ## 💻 사용 예시
-TypeScript
+```
+절대 경로 사용 시
 import Calendar from "@/components/common/Calendar/Calendar";
+import CalendarDate from "@/components/common/Calendar/CalendarDate";
+import CalendarTime from "@/components/common/Calendar/CalendarTime";
+
+상대 경로 사용 시
+import Calendar from "../components/common/Calendar/Calendar";
+import CalendarDate from "../components/common/Calendar/CalendarDate";
+import CalendarTime from "../components/common/Calendar/CalendarTime";
+```
+
+통합 사용예시
 ```
 export default function Page() {
   return (
@@ -44,6 +55,38 @@ export default function Page() {
     </div>
   );
 }
+```
+
+단독 사용 예시(날짜)
+```
+import { useState } from "react";
+
+const DatePickerOnly = () => {
+  const [date, setDate] = useState<Date | null>(null);
+
+  return (
+    <CalendarDate 
+      selectedDate={date} 
+      onSelectDate={(newDate) => setDate(newDate)} 
+    />
+  );
+};
+```
+
+단독 사용 예시(시간)
+```
+import { useState } from "react";
+
+const TimePickerOnly = () => {
+  const [time, setTime] = useState<string | null>(null);
+
+  return (
+    <CalendarTime 
+      selectedTime={time} 
+      onSelectTime={(newTime) => setTime(newTime)} 
+    />
+  );
+};
 ```
 
 
