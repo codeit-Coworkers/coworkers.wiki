@@ -93,4 +93,3 @@ const TimePickerOnly = () => {
 ## 🛠 내부 로직 (Selection Logic)
 - Header Navigation: ◀, ▶ 버튼으로 월 단위 이동이 가능하며, 중앙의 년/월 클릭 시 선택 모드(Year -> Month -> Day)가 전환됩니다.
 - Time Slot: 00:00부터 23:30까지 30분 단위의 시간 슬롯을 제공하며, 오전/오후 탭으로 구분됩니다.
-- Selection Display: 날짜와 시간이 모두 선택되었을 때만 하단에 YYYY. MM. DD. HH:mm 선택됨 안내 바가 노출됩니다.
