@@ -330,3 +330,6 @@ export const ERROR_CODE = {
   4011: { code: "4011", message: "로그인이 만료되었습니다.", requireLogin: true },
 };
 ```
+
+
+## 참고 문서: https://lasbe.tistory.com/204
