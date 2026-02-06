@@ -20,3 +20,7 @@
 - [Tasks API 명세 (frequencyType별 정리)](https://github.com/codeit-Coworkers/coworkers/wiki/Tasks-API-%EB%AA%85%EC%84%B8-(frequencyType%EB%B3%84-%EC%A0%95%EB%A6%AC))
 - [테스트계정](https://github.com/codeit-Coworkers/coworkers/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B3%84%EC%A0%95)
 - [에러 처리 시스템 가이드(ErrorBoundary Suspense 사용법)](https://github.com/codeit-Coworkers/coworkers/wiki/%EC%97%90%EB%9F%AC-%EC%B2%98%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%80%EC%9D%B4%EB%93%9C(ErrorBoundary---Suspense-%EC%82%AC%EC%9A%A9%EB%B2%95))
+
+
+### 트러블 슈팅(문제 해결)
+- [드롭다운 외부 클릭 시 닫히지 않던 문제 해결 (Click Outside 이벤트 트러블슈팅)](https://github.com/codeit-Coworkers/coworkers/wiki/%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EC%99%B8%EB%B6%80-%ED%81%B4%EB%A6%AD-%EC%8B%9C-%EB%8B%AB%ED%9E%88%EC%A7%80-%EC%95%8A%EB%8D%98-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-(Click-Outside-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85))
