@@ -23,4 +23,4 @@
 
 
 ### 트러블 슈팅(문제 해결)
-- [드롭다운 동시에 여러개가 열렸던 문제 해결 (이벤트 캡쳐링과 버블링)](https://github.com/codeit-Coworkers/coworkers/wiki/%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EC%99%B8%EB%B6%80-%ED%81%B4%EB%A6%AD-%EC%8B%9C-%EB%8B%AB%ED%9E%88%EC%A7%80-%EC%95%8A%EB%8D%98-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-(Click-Outside-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85))
+- [드롭다운 동시에 여러개가 열렸던 문제 해결 (이벤트 캡쳐링과 버블링)](https://github.com/codeit-Coworkers/coworkers/wiki/%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%97%AC%EB%9F%AC%EA%B0%9C%EA%B0%80-%EC%97%B4%EB%A0%B8%EB%8D%98-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-(%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%BA%A1%EC%B3%90%EB%A7%81%EA%B3%BC-%EB%B2%84%EB%B8%94%EB%A7%81))
