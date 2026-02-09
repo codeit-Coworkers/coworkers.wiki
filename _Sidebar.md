@@ -3,3 +3,4 @@
 - [폴더 구조](https://github.com/codeit-Coworkers/coworkers/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0-%EA%B2%B0%EC%A0%95-%EB%A1%9C%EA%B7%B8)
 - [컴포넌트](https://github.com/codeit-Coworkers/coworkers/wiki/Components)
 - [회의록](https://github.com/codeit-Coworkers/coworkers/wiki/%F0%9F%93%9D-%ED%9A%8C%EC%9D%98%EB%A1%9D-&-%EB%B0%8F-%EC%9E%91%EC%97%85-%EA%B8%B0%EB%A1%9D)
+- [컴포넌트 고도화 제안](https://github.com/codeit-Coworkers/coworkers/wiki/Components_refactor)
