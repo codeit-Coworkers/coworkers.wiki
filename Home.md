@@ -22,6 +22,7 @@
 - [에러 처리 시스템 가이드(ErrorBoundary Suspense 사용법)](https://github.com/codeit-Coworkers/coworkers/wiki/%EC%97%90%EB%9F%AC-%EC%B2%98%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%80%EC%9D%B4%EB%93%9C(ErrorBoundary---Suspense-%EC%82%AC%EC%9A%A9%EB%B2%95))
 - [기능 확장에 대하여...](https://github.com/codeit-Coworkers/coworkers/wiki/%EA%B8%B0%EB%8A%A5-%ED%99%95%EC%9E%A5%EC%97%90-%EB%8C%80%ED%95%9C-%EB%85%BC%EC%9D%98)
 - [에러/로딩 처리 책임 분리 가이드라인](https://github.com/codeit-Coworkers/coworkers/wiki/%EC%97%90%EB%9F%AC-%EB%A1%9C%EB%94%A9-%EC%B2%98%EB%A6%AC-%EC%B1%85%EC%9E%84-%EB%B6%84%EB%A6%AC-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8)
+- https://github.com/codeit-Coworkers/coworkers/wiki/withAuth-HOC-%E2%80%90-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B3%B4%ED%98%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%80%EC%9D%B4%EB%93%9C
 
 ### 🔧 트러블 슈팅(문제 해결)
 - [드롭다운 동시에 여러개가 열렸던 문제 해결 (이벤트 캡쳐링과 버블링)](https://github.com/codeit-Coworkers/coworkers/wiki/%EB%93%9C%EB%A1%AD%EB%8B%A4%EC%9A%B4-%EB%8F%99%EC%8B%9C%EC%97%90-%EC%97%AC%EB%9F%AC%EA%B0%9C%EA%B0%80-%EC%97%B4%EB%A0%B8%EB%8D%98-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-(%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%BA%A1%EC%B3%90%EB%A7%81%EA%B3%BC-%EB%B2%84%EB%B8%94%EB%A7%81))
