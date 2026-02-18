@@ -8,6 +8,6 @@
 ### - [toast](https://github.com/codeit-Coworkers/coworkers/wiki/Toast-Component)
 ### - button
 ### - input
-### - modal
-### - dropdown
+### - [modal](https://github.com/codeit-Coworkers/coworkers/wiki/Modal-Component)
+### - [dropdown](https://github.com/codeit-Coworkers/coworkers/wiki/Dropdown-Component)
 ### - [gnb](https://github.com/codeit-Coworkers/coworkers/wiki/GNB-Component)
